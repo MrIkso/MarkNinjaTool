@@ -16,7 +16,7 @@ internal class SRTParser : IParser
 
     public void Decode(string inputFilePath, string outputFilePath)
     {
-        BinaryReader reader = new BinaryReader(File.Open(inputFilePath, FileMode.Open));
+        using BinaryReader reader = new BinaryReader(File.Open(inputFilePath, FileMode.Open));
 
         // читаємо заголовок файлу
 
