@@ -5,7 +5,7 @@ using System.Text;
 
 namespace MarkNinjaTool;
 
-internal class SRTParser : IParser
+internal class STRParser : IParser
 {
 
     class STREntry

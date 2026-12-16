@@ -97,14 +97,14 @@ class Program
 
     static void DecodeStr(string input, string output)
     {
-        IParser parser = new SRTParser();
+        IParser parser = new STRParser();
         parser.Decode(input, output);
         Console.WriteLine($".str decoded: {input} -> {output}");
     }
 
     static void EncodeStr(string input, string output)
     {
-        IParser parser = new SRTParser();
+        IParser parser = new STRParser();
         parser.Encode(input, output);
         Console.WriteLine($".str encoded: {input} -> {output}");
     }
